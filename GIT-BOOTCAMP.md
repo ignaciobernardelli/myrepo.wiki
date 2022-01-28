@@ -1,6 +1,6 @@
 ## # Git Commands
 
 ### LOGS
-`git log` commit's log
+`git log` = commit's log
 
-`git log --one-line` view line by line
+`git log --one-line` = view line by line
