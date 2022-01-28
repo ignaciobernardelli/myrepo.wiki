@@ -42,3 +42,23 @@
 `git diff commit1...commit2` = compare commits
 
 `git diff HEAD HEAD~1` = compare current to previous commits (1 is number of previous commit)
+
+### RESTORE
+`git restore --staged <filename>` = remove a specific file from the staging area
+
+`git restore --stagged .` = remove all the files that are currently staged.
+
+### STASH
+`git stash` = save changes that are you not yet ready to commit. Alias for `git stash save`
+
+`git stash pop` = remove the most recently stashed changes in you stash
+
+`git stash apply` = apply whatever is stashed away without removing it from the stash. Example: multiple branches
+
+`git stash list` = list different stash
+
+`git stash apply stash@{2}` = apply specific stash
+
+`git stahs drop stash@{2}` = delete particular stash
+
+`git stash clear` = clear all stashes
