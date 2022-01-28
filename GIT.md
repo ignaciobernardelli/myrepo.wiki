@@ -14,3 +14,15 @@
 `git branch` = list branches
 
 `git switch` = switch branches
+
+`git switch -c` = create and switch branch
+
+`git switch -d` = delete branch
+
+`git switch -D` = force delete branch
+
+`git switch -m` = move/rename branch
+
+`git switch -v` = view more details/information from branches 
+
+`git checkout` = old commando to switch
