@@ -26,3 +26,9 @@
 `git switch -v` = view more details/information from branches 
 
 `git checkout` = old commando to switch
+
+### MERGE
+"fast-forward merge":
+Fast forward merge can be performed when there is a direct linear path from the source branch to the target branch. In fast-forward merge, git simply moves the source branch pointer to the target branch pointer without creating an extra merge commit.
+
+`git merge branch`
