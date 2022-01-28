@@ -28,7 +28,17 @@
 `git checkout` = old commando to switch
 
 ### MERGE
-"fast-forward merge":
-Fast forward merge can be performed when there is a direct linear path from the source branch to the target branch. In fast-forward merge, git simply moves the source branch pointer to the target branch pointer without creating an extra merge commit.
-
 `git merge branch`
+
+### DIFF
+`git diff HEAD` = list all changes in teh working tree since your las commit
+
+`git diff` = Compares staging areas and working dir
+
+`git diff --staged` | `git diff --cached` = Will list the changes between the staging area and our last commit
+
+`git diff branch1...(or space)branch2` = Compare branches
+
+`git diff commit1...commit2` = compare commits
+
+`git diff HEAD HEAD~1` = compare current to previous commits (1 is number of previous commit)
