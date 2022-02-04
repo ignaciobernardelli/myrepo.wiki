@@ -1,20 +1,30 @@
 ### COMMIT
 `git commit --ammend` = fixing mistakes in last commit
+
 `.gitignore` = Ignore files tracking - www.gitignore.io << Web with templates
 
 ### LOG
 `git log` = commit's log
+
 `git log --one-line` = view line by line
 
 ### BRANCH
 `git branch "new-branch"` = Create new branch
+
 `git branch` = list branches
+
 `git switch` = switch branches
+
 `git switch -c` = create and switch branch
+
 `git switch -d` = delete branch
+
 `git switch -D` = force delete branch
+
 `git switch -m` = move/rename branch
+
 `git switch -v` = view more details/information from branches
+
 `git switch -` = return to previous branch
 
 ### MERGE
@@ -22,31 +32,48 @@
 
 ### DIFF
 `git diff HEAD` = list all changes in teh working tree since your las commit
+
 `git diff` = Compares staging areas and working dir
+
 `git diff --staged` | `git diff --cached` = Will list the changes between the staging area and our last commit
+
 `git diff branch1...(or space)branch2` = Compare branches
+
 `git diff commit1...commit2` = compare commits
+
 `git diff HEAD HEAD~1` = compare current to previous commits (1 is number of previous commit)
 
 ### RESTORE
 `git restore --staged <filename>` = remove a specific file from the staging area
+
 `git restore --stagged .` = remove all the files that are currently staged.
 
 ### STASH
 `git stash` = save changes that are you not yet ready to commit. Alias for `git stash save`
+
 `git stash pop` = remove the most recently stashed changes in you stash
+
 `git stash apply` = apply whatever is stashed away without removing it from the stash. Example: multiple branches
+
 `git stash list` = list different stash
+
 `git stash apply stash@{2}` = apply specific stash
+
 `git stahs drop stash@{2}` = delete particular stash
+
 `git stash clear` = clear all stashes
 
 ### CHECKOUT (old command to switch)
 `git checkout "namebranch"` = change branch
+
 `git checkout hash` = detached HEAD and move to specific commit (hash): You are in 'detached HEAD' state. You can look around, make experimental changes and commit them, and you can discard any commits you make in this state without impacting any branches by switching back to a branch.
+
 For example, we can run git checkout "hash", then copy that code to other place or create a new branch from this commit.
+
 `git checkout HEAD~1` = refers to the commit before HEAD(parent)
+
 `git checkout HEAD~2` = refers to 2 commits before HEAD(grandparent)
+
 `git checkout HEAD <file>` or `git checkout -- <file>`= refers to last commit in file
 
 ### RESTORE
