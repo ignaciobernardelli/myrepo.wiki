@@ -63,7 +63,7 @@
 
 `git stash clear` = clear all stashes
 
-### CHECKOUT (old command to switch)
+### CHECKOUT
 `git checkout "namebranch"` = change branch
 
 `git checkout hash` = detached HEAD and move to specific commit (hash): You are in 'detached HEAD' state. You can look around, make experimental changes and commit them, and you can discard any commits you make in this state without impacting any branches by switching back to a branch.
