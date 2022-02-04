@@ -23,9 +23,9 @@
 
 `git switch -m` = move/rename branch
 
-`git switch -v` = view more details/information from branches 
+`git switch -v` = view more details/information from branches
 
-`git checkout` = old commando to switch
+`git switch -` = return to previous branch
 
 ### MERGE
 `git merge branch`
@@ -63,10 +63,18 @@
 
 `git stash clear` = clear all stashes
 
-### CHECKOUT
+### CHECKOUT (old command to switch)
+
 `git checkout "namebranch"` = change branch
 
 `git checkout hash` = detached HEAD and move to specific commit (hash): You are in 'detached HEAD' state. You can look around, make experimental changes and commit them, and you can discard any commits you make in this state without impacting any branches by switching back to a branch.
+
+For example, we can run git checkout "hash", then copy that code to other place or create a new branch from this commit.
+
+`git checkout HEAD~1` = refers to the commit before HEAD(parent)
+
+`git checkout HEAD~2` = refers to 2 commits before HEAD(grandparent)
+`git checkout HEAD~2` = refers to 2 commits before HEAD(grandparent)
 
 
 
