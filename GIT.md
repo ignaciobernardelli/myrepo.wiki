@@ -66,7 +66,7 @@
 ### CHECKOUT
 `git checkout "namebranch"` = change branch
 
-`git checkout hash` = detached HEAD and move to specific commit (hash): You are in 'detached HEAD' state. You can look around, make experimental changes and commit them, and you can discard any commits you make in this state without impacting any branches by switching back to a branch.
+`git checkout <commit-hash>` = detached HEAD and move to specific commit (hash): You are in 'detached HEAD' state. You can look around, make experimental changes and commit them, and you can discard any commits you make in this state without impacting any branches by switching back to a branch.
 
 For example, we can run git checkout "hash", then copy that code to other place or create a new branch from this commit.
 
@@ -78,6 +78,7 @@ For example, we can run git checkout "hash", then copy that code to other place 
 
 ### RESTORE
 [Official Doc - git restore](https://git-scm.com/docs/git-restore)
+
 `git restore <file>` = Restore the file to the contents in the HEAD. NOTE: The above commando is not "undoable". If you have uncommited changes in the file, they will be LOST!
 
 `git restore --source HEAD~1 <file>` = Restore the contents of file to its state from the commit prior to HEAD.
@@ -86,12 +87,16 @@ For example, we can run git checkout "hash", then copy that code to other place 
 
 ### RESET
 [Official Doc - git reset](https://git-scm.com/docs/git-reset)
+
 `git reset <commit-hash>` = reset the repo back to a specific commit. The commits are gone.
 
+`git reset --hard HEAD~1` or `git reset --hard <commit>` = delete the last commit and associated changes.
 
+If you want to reverse some commit that you havent's shared with others, use reset and no one will ever know!
 
+### REVERT
+[Official Doc - git revert](https://git-scm.com/docs/git-revert)
 
+`git revert <commit-hash>` = create a brand new commit which reverses/undos the changes from a commit.
 
-
-
-
+If you want to reverse some commits that other people already have on theri machines, you should use revert.
