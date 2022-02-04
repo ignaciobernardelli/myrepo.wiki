@@ -77,6 +77,7 @@ For example, we can run git checkout "hash", then copy that code to other place 
 `git checkout HEAD <file>` or `git checkout -- <file>`= refers to last commit in file
 
 ### RESTORE
+`git restore <file>` = Restore the file to the contents in the HEAD. NOTE: The above commando is not "undoable". If you have uncommited changes in the file, they will be LOST!  [git restore](https://git-scm.com/docs/git-restore)
 
 
 
