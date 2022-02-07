@@ -13,6 +13,10 @@
 
 `git branch` = list branches
 
+`git branch -M <new-name-branch>` = rename branch
+
+### SWITCH
+
 `git switch` = switch branches
 
 `git switch -c` = create and switch branch
@@ -100,3 +104,32 @@ If you want to reverse some commit that you havent's shared with others, use res
 `git revert <commit-hash>` = create a brand new commit which reverses/undos the changes from a commit.
 
 If you want to reverse some commits that other people already have on theri machines, you should use revert.
+
+### CLONE
+[Connecting to GitHub with SSH](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
+
+`git clone <url>` = To clone a repo
+
+### CONFIG
+
+`git config --global user.name "My Name"`
+
+`git config --global user.email myemail@gmall.com`
+
+### REMOTE
+
+`git remote -v` = list remotes repositories
+
+`git remote add <name> <url>` = Add a new remote
+
+`git remote rename <old> <new>` = Rename remote
+
+`git remote remove <name>` = Remove remote
+
+### PUSH
+
+`git push <remote> <branch>` = Push to Github
+
+`git push <remote> <local-branch>:<remote-branch>` = Push our local branch up to a different remote branch
+
+`git push -u origin master` = set the upstream of the local master branch. Then you can use only `git push`
