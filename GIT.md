@@ -13,6 +13,8 @@
 
 `git branch` = list branches
 
+`git branch -r` = list remote branches
+
 `git branch -M <new-name-branch>` = rename branch
 
 ### SWITCH
@@ -20,6 +22,8 @@
 `git switch` = switch branches
 
 `git switch -c` = create and switch branch
+
+`git switch <remote-branch-name>` = create a new local branch from the remote branch of the same name
 
 `git switch -d` = delete branch
 
@@ -133,3 +137,24 @@ If you want to reverse some commits that other people already have on theri mach
 `git push <remote> <local-branch>:<remote-branch>` = Push our local branch up to a different remote branch
 
 `git push -u origin master` = set the upstream of the local master branch. Then you can use only `git push`
+
+### FETCH
+ 
+`git fetch <remote>` = fetches branches and history from a specific remote repository. It only updates remote tracking branches.
+
+`git fetch origin` = fetch all changes from the origin remote repository
+
+### PULL
+
+git pull = git fetch + git merge
+
+`git pull <remote> <branch>` = retrieve changes from a remote repository
+
+`git pull` = assumes remote will default to origin, branch will default to whatever tracking connection is configured for your current branch.
+
+
+
+
+
+
+
