@@ -162,6 +162,7 @@ There are two main ways to use the git rebase command: as an alternative to merg
 `git rebase -i HEAD~4` = will enter the interactive mode, which allow us to edit commits, add files, drop commits, etc. Note that we need to specify how far back we want to rewrite commits.
 
 options in interactive mode:
+
 `pick` use commit
 
 `reword` use commit, but edit the commit message
