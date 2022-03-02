@@ -152,9 +152,24 @@ git pull = git fetch + git merge
 
 `git pull` = assumes remote will default to origin, branch will default to whatever tracking connection is configured for your current branch.
 
+### REBASE
 
+[Rebasing:] (https://git-scm.com/docs/git-rebase)
+There are two main ways to use the git rebase command: as an alternative to merging, as a cleanup tool.
 
+`git rebase <branch-name>` = run into own branch, never run into master
 
+`git rebase -i HEAD~4` = will enter the interactive mode, which allow us to edit commits, add files, drop commits, etc. Note that we need to specify how far back we want to rewrite commits.
 
+options in interactive mode:
+`pick` use commit
 
+`reword` use commit, but edit the commit message
 
+`edit` use commit, but stop for amending
+
+`fixup` use commit contents but meld it into previous
+
+`drop` remove commit
+
+ 
