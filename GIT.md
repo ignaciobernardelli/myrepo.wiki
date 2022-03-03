@@ -173,4 +173,12 @@ options in interactive mode:
 
 `drop` remove commit
 
- 
+ ### TAG
+
+(https://git-scm.com/book/es/v2/Fundamentos-de-Git-Etiquetado)
+
+`git tag` = list tags
+
+`git tag <tag-name>` = add simple tag
+
+`git tag -a` = additional comments
