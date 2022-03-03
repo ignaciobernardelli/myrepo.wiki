@@ -154,7 +154,7 @@ git pull = git fetch + git merge
 
 ### REBASE
 
-[Rebasing:] (https://git-scm.com/docs/git-rebase)
+[Rebasing:](https://git-scm.com/docs/git-rebase)
 There are two main ways to use the git rebase command: as an alternative to merging, as a cleanup tool.
 
 `git rebase <branch-name>` = run into own branch, never run into master
@@ -175,7 +175,7 @@ options in interactive mode:
 
  ### TAG
 
-(https://git-scm.com/book/es/v2/Fundamentos-de-Git-Etiquetado)
+[GIT TAG](https://git-scm.com/book/es/v2/Fundamentos-de-Git-Etiquetado)
 
 `git tag` = list tags
 
