@@ -182,3 +182,5 @@ options in interactive mode:
 `git tag <tag-name>` = add simple tag
 
 `git tag -a` = additional comments
+
+`git push --tags` = push all tags
