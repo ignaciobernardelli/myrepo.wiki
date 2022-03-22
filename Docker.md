@@ -28,5 +28,8 @@
 
 `docker login` = sign in hub.docker.com
 
+`docker-compose up -d` = Up configuration docker compose file
+
+`docker-compose down` = down configuration from docker-compose file
 
 
